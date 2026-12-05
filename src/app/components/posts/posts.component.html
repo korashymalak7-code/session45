@@ -1,0 +1,10 @@
+<p>posts works!</p>
+
+<p> <i class="fa-solid fa-house"></i>user name : {{ user().name }}</p>
+
+<div class="container bg-secondary rounded-3 p-2">
+  <p>Posts :</p>
+  @for (post of posts(); track $index) {
+    <p>{{ post.title }}</p>
+  }
+</div>
